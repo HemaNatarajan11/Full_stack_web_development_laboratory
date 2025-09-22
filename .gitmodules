@@ -1,0 +1,6 @@
+[submodule "Portfolio-Webiste"]
+	path = Portfolio-Webiste
+	url = https://github.com/HemaNatarajan11/Portfolio-Webiste.git
+[submodule "portfolio_db_connection"]
+	path = portfolio_db_connection
+	url = https://github.com/HemaNatarajan11/portfolio_db_connection.git
